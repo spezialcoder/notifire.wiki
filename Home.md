@@ -1,6 +1,7 @@
 Welcome to the notifire wiki!
 
 **How do i install notifire**
+----------------------------------------------------------------
 First, create a new user with "python nadduser.py <name> <role> <password>" For Role, enter "admin.role" for an admin right for "user.role"
 
 Now configure notifire.conf
@@ -24,7 +25,7 @@ secret = 4d4152436e6a4a656b5551587463504d7959766e47587854656159567444
 Now you can start notifire with "python notifire.py"
 
 **Working with notifire**
-
+-----------------------------------------------------------------
 Once you've configured and installed everything, you can connect a PC on the same network to notifire with the command "python notifire_client.py".
 
 NOTE: You must execute the command in the folder where notifire_client.py is. Standart in the folder client
