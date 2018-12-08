@@ -3,6 +3,7 @@ Welcome to the notifire wiki!
 **How do i install notifire**
 ----------------------------------------------------------------
 First, create a new user with "python nadduser.py <name> <role> <password>" For Role, enter "admin.role" for an admin right for "user.role"
+Note: With "python nadduser.py --delete <user>" you can delete users
 
 Now configure notifire.conf
 An example
